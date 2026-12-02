@@ -1,113 +1,50 @@
 <!DOCTYPE html>
 <html lang="fr">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Politique de confidentialité — Kit &amp; Kick</title>
-    <meta name="robots" content="index, follow">
-    <link rel="alternate" hreflang="it" href="privacy-it.html">
-    <link rel="alternate" hreflang="en" href="privacy-en.html">
-    <link rel="alternate" hreflang="fr" href="privacy-fr.html">
-    <link rel="alternate" hreflang="es" href="privacy-es.html">
-    <link rel="alternate" hreflang="de" href="privacy-de.html">
-    <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: #0B1830;
-      color: #E6EEF8;
-    }
-    main { max-width: 760px; margin: 0 auto; padding: 28px 20px 60px; }
-    nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
-    nav a {
-      padding: 6px 12px; border: 1px solid #294968; border-radius: 999px;
-      color: #8FD0FF; text-decoration: none; font-size: 14px;
-    }
-    nav a.on { background: #F5B82E; border-color: #F5B82E; color: #0B1830; font-weight: 700; }
-    header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
-    header img { width: 72px; height: 72px; border-radius: 16px; flex-shrink: 0; }
-    h1 { font-size: 30px; line-height: 1.2; margin: 0; }
-    h2 { font-size: 19px; margin: 30px 0 8px; color: #F5B82E; }
-    .upd { color: #8DA8C5; font-size: 14px; margin: 0 0 18px; }
-    a { color: #8FD0FF; }
-    ul { padding-left: 20px; }
-    li { margin: 8px 0; }
-    p { margin: 10px 0; }
-    footer { margin-top: 40px; color: #8DA8C5; font-size: 13px; }
-    @media (prefers-color-scheme: light) {
-      body { background: #fff; color: #14213a; }
-      h2 { color: #8a5a00; }
-      a, nav a { color: #0a58ca; }
-      nav a { border-color: #c5d0e0; }
-      nav a.on { background: #0B1830; border-color: #0B1830; color: #fff; }
-      .upd, footer { color: #5b6b82; }
-    }
-    @media (max-width: 480px) {
-      header img { width: 56px; height: 56px; }
-      h1 { font-size: 24px; }
-    }
-    </style>
-  </head>
-  <body>
-    <main>
-      <nav aria-label="Language">
-      <a href="privacy-it.html" hreflang="it" lang="it">Italiano</a>
-      <a href="privacy-en.html" hreflang="en" lang="en">English</a>
-      <a href="privacy-fr.html" class="on" aria-current="page" hreflang="fr" lang="fr">Français</a>
-      <a href="privacy-es.html" hreflang="es" lang="es">Español</a>
-      <a href="privacy-de.html" hreflang="de" lang="de">Deutsch</a>
-      </nav>
-
-      <header>
-        <img src="kk-icon.png" alt="Kit &amp; Kick" width="72" height="72">
-        <h1>Politique de confidentialité</h1>
-      </header>
-      <p class="upd">Dernière mise à jour : 27 novembre 2026</p>
-      <p>Cette politique explique comment l'application <strong>Kit &amp; Kick</strong> traite vos données personnelles.</p>
-
-      <h2>Qui sommes-nous</h2>
-      <p>Le responsable du traitement est <strong>Federico Coppola</strong>, développeur de l'application Kit &amp; Kick.</p>
-      <p>Pour toute demande relative à la confidentialité, écrivez à : <a href='mailto:info.fc.developer@gmail.com'>info.fc.developer@gmail.com</a>.</p>
-
-      <h2>Quelles données nous traitons</h2>
-      <p>Kit &amp; Kick est un jeu de quiz sur le football. Vous pouvez jouer en tant qu'invité ou créer un compte.</p>
-      <ul>
-        <li><strong>Données du compte :</strong> si vous créez un compte, votre adresse e-mail, un mot de passe (géré par Firebase Authentication et inaccessible pour nous) et un pseudo de votre choix. Si vous jouez en invité, un identifiant anonyme et un pseudo automatique du type « Guest_1234 » sont créés.</li>
-        <li><strong>Identifiant utilisateur :</strong> un code unique (UID) attribué par Firebase à chaque utilisateur, invités compris.</li>
-        <li><strong>Données de jeu :</strong> points d'expérience (XP), niveau et, pour chaque partie terminée, le mode de jeu, les points, les bonnes réponses, le nombre de questions et la date.</li>
-        <li><strong>Données sur l'appareil :</strong> la langue choisie et la session de connexion sont enregistrées localement sur votre appareil.</li>
-      </ul>
-      <p>Nous ne collectons ni position, ni contacts, ni photos, ni microphone, ni caméra, ni données de paiement. Nous n'utilisons ni publicité, ni outils d'analyse, ni outils de suivi.</p>
-
-      <h2>Pourquoi nous les traitons et sur quelle base juridique</h2>
-      <ul>
-        <li>Pour créer et gérer votre compte et vous permettre de jouer, en sauvegardant votre progression et l'historique des parties : exécution du service que vous demandez (art. 6.1.b RGPD).</li>
-        <li>Pour la sécurité et le bon fonctionnement du service : intérêt légitime (art. 6.1.f RGPD).</li>
-      </ul>
-
-      <h2>Avec qui nous les partageons</h2>
-      <p>Les données sont hébergées sur les services de <strong>Google Firebase</strong> (Authentication et Cloud Firestore), qui agit comme notre prestataire (sous-traitant). Nous ne vendons pas vos données et ne les partageons pas à des fins publicitaires. Les autres utilisateurs ne peuvent voir ni votre profil ni vos parties.</p>
-      <p>Google peut traiter les données en dehors de l'Espace économique européen (par exemple aux États-Unis) sur la base des garanties prévues par le RGPD (clauses contractuelles types et/ou décision d'adéquation).</p>
-
-      <h2>Durée de conservation</h2>
-      <p>Tant que vous conservez votre compte. Lorsque vous demandez la suppression du compte, nous supprimons votre profil et l'historique de vos parties.</p>
-
-      <h2>Vos droits</h2>
-      <p>Vous pouvez demander l'accès, la rectification, l'effacement, la limitation et la portabilité de vos données, et vous opposer au traitement, en écrivant à <a href='mailto:info.fc.developer@gmail.com'>info.fc.developer@gmail.com</a>. Vous avez également le droit d'introduire une réclamation auprès de votre autorité de protection des données (en France : <a href='https://www.cnil.fr'>www.cnil.fr</a>).</p>
-
-      <h2>Comment supprimer votre compte et vos données</h2>
-      <p>Écrivez à <a href='mailto:info.fc.developer@gmail.com'>info.fc.developer@gmail.com</a> depuis l'adresse e-mail du compte (ou en indiquant votre pseudo), avec l'objet « Suppression de compte Kit &amp; Kick ». Nous supprimons le compte et les données associées sous 30 jours.</p>
-
-      <h2>Âge minimum</h2>
-      <p>L'application ne s'adresse pas aux enfants. En Italie, l'utilisation d'un service en ligne avec inscription exige d'avoir au moins 14 ans ou le consentement d'un titulaire de l'autorité parentale.</p>
-
-      <h2>Modifications de cette politique</h2>
-      <p>Si nous modifions le traitement des données (par exemple en ajoutant des classements publics), nous mettrons à jour cette page et la date ci-dessus.</p>
-
-      <footer>
-        Kit &amp; Kick &middot; <a href="mailto:info.fc.developer@gmail.com">info.fc.developer@gmail.com</a>
-      </footer>
-    </main>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité de Kit &amp; Kick</title>
+<style>body{margin:0;background:#0B1830;color:#E6EEF9;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}main{max-width:760px;margin:0 auto;padding:28px 20px 60px}header{display:flex;align-items:center;gap:16px;margin-bottom:6px}header img{width:72px;height:72px;border-radius:16px}h1{font-size:1.7rem;margin:0;color:#FFD21F}h2{font-size:1.15rem;margin:30px 0 8px;color:#55B8FF}p{margin:8px 0}a{color:#FFD21F}.upd{color:#8FB0D6;font-size:.92rem;margin:4px 0 18px}nav{margin-top:40px;padding-top:16px;border-top:1px solid #1F3A66;font-size:.95rem}nav a{margin-right:14px}</style>
+</head>
+<body>
+<main>
+<header><img src="kk-icon.png" alt="Kit &amp; Kick"><h1>Politique de confidentialité de Kit &amp; Kick</h1></header>
+<p class="upd">Dernière mise à jour: 2 décembre 2026</p>
+<h2>1. Responsable du traitement</h2>
+<p>Le responsable du traitement est Federico Coppola, développeur de l’application Kit &amp; Kick. Pour toute demande relative à la vie privée, écrivez à <a href="mailto:info.fc.developer@gmail.com">info.fc.developer@gmail.com</a>.</p>
+<h2>2. Quelles données nous collectons</h2>
+<p><b>Compte.</b> Si vous vous inscrivez avec e-mail et mot de passe : votre adresse e-mail et votre mot de passe (géré par Firebase Authentication, je ne peux pas le lire). Si vous vous connectez avec Google ou Apple : l’e-mail et l’identifiant que le fournisseur nous transmet (avec Apple, ce peut être une adresse relais privée). Si vous jouez en invité : un identifiant anonyme.</p>
+<p><b>Profil.</b> Le pseudonyme que vous choisissez et, si vous le souhaitez, votre nationalité. Chaque compte reçoit un identifiant technique (UID).</p>
+<p><b>Données de jeu.</b> XP, niveau, points, aides disponibles, récompenses quotidiennes et missions, et pour chaque partie le mode, le score, les bonnes réponses et la date. Si vous participez, aussi les résultats de tournois et de duels.</p>
+<p><b>Signalements.</b> Si vous envoyez un signalement depuis l’app : le texte que vous écrivez, la catégorie, votre pseudonyme, votre e-mail si vous le fournissez, la langue, la version de l’app et le système d’exploitation.</p>
+<p><b>Données sur l’appareil.</b> Langue choisie et session de connexion, enregistrées uniquement sur votre téléphone.</p>
+<p>Nous ne collectons ni position, ni contacts, ni photos, ni micro, ni caméra, ni données de paiement. L’app ne contient ni publicité ni outil d’analyse ou de suivi.</p>
+<h2>3. Pourquoi nous les utilisons et sur quelle base</h2>
+<p>Pour créer et gérer votre compte, vous faire jouer, enregistrer progression et historique, afficher classements, tournois et duels : exécution du service demandé (art. 6.1.b RGPD).</p>
+<p>Pour la sécurité, la prévention des abus et le bon fonctionnement (par exemple la vérification de l’e-mail et les limites de signalements) : intérêt légitime (art. 6.1.f RGPD).</p>
+<p>Pour la nationalité, facultative : votre consentement (art. 6.1.a RGPD), que vous pouvez ne pas donner.</p>
+<h2>4. Ce que voient les autres joueurs</h2>
+<p>Les classements et tournois affichent votre pseudonyme, votre nationalité (si renseignée), XP, niveau, points et score. Dans les duels, votre adversaire voit votre pseudonyme et le résultat. Votre e-mail et votre mot de passe ne sont jamais visibles. Choisissez un pseudonyme qui ne vous identifie pas.</p>
+<h2>5. Services tiers</h2>
+<p><b>Google Firebase</b> (Authentication et Cloud Firestore) : stocke les comptes et les données de jeu. Google agit comme sous-traitant.</p>
+<p><b>Se connecter avec Google</b> et <b>avec Apple</b> : si vous les choisissez, Google ou Apple vous authentifient selon leurs propres politiques et ne nous envoient que les données du point 2.</p>
+<p><b>Google Sheets / Apps Script</b> : les signalements envoyés arrivent dans une feuille privée accessible uniquement au développeur.</p>
+<p>Les données ne sont ni vendues ni utilisées pour la publicité. Certains prestataires peuvent traiter des données hors UE (par exemple aux États-Unis) avec les garanties du RGPD.</p>
+<h2>6. Conservation</h2>
+<p>Nous conservons les données tant que votre compte existe. Quand vous le supprimez, profil, pseudonyme, résultats, bonus et positions aux classements et tournois sont supprimés immédiatement. Des copies techniques peuvent subsister brièvement dans les systèmes de Google avant suppression définitive. Les signalements sont conservés le temps nécessaire à leur traitement et vous pouvez demander leur suppression.</p>
+<h2>7. Comment supprimer votre compte</h2>
+<p>Dans l’app, ouvrez <b>Profil → Supprimer mon compte</b> et confirmez (avec un compte à mot de passe, il vous sera demandé ; avec Google ou Apple, vous devrez vous reconnecter). C’est définitif et cela supprime les données du point 6.</p>
+<p>Dans les duels déjà terminés, votre nom est remplacé par « Account eliminato » afin que l’historique de l’autre joueur reste correct ; les duels non terminés sont supprimés.</p>
+<p>Vous pouvez aussi demander la suppression en écrivant à <a href="mailto:info.fc.developer@gmail.com">info.fc.developer@gmail.com</a> avec l’objet « Suppression de compte Kit &amp; Kick » : nous le ferons sous 30 jours.</p>
+<h2>8. Vos droits</h2>
+<p>Vous pouvez demander l’accès, la rectification, l’effacement, la limitation, la portabilité et l’opposition en écrivant à <a href="mailto:info.fc.developer@gmail.com">info.fc.developer@gmail.com</a>. Nous répondons sous 30 jours. Vous pouvez aussi saisir l’autorité de protection des données de votre pays.</p>
+<h2>9. Âge minimum</h2>
+<p>L’app ne s’adresse pas aux enfants. En Italie, il faut avoir au moins 14 ans ou le consentement du titulaire de l’autorité parentale. Si vous pensez qu’un mineur a créé un compte sans consentement, écrivez-nous et nous le supprimerons.</p>
+<h2>10. Sécurité</h2>
+<p>Les données sont chiffrées en transit et protégées par les règles d’accès de Firebase : chaque utilisateur ne peut lire et modifier que ses propres données. Aucun système n’est sûr à 100 %, mais nous travaillons à réduire les risques.</p>
+<h2>11. Modifications</h2>
+<p>Si cette politique change, nous mettrons à jour cette page et la date ci-dessus.</p>
+<nav>Autres langues: <a href="privacy-it.html">Italiano</a> <a href="privacy-en.html">English</a> <a href="privacy-es.html">Español</a> <a href="privacy-de.html">Deutsch</a></nav>
+</main>
+</body>
 </html>
