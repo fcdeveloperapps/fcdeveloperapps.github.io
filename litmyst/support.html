@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LitMyst – Assistenza / Support</title>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#012047;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center}
+  main{max-width:480px;padding:32px}
+  .icon{display:block;width:112px;height:112px;margin:0 auto 16px;border-radius:22%;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+  h1{margin:0 0 4px;font-size:34px;font-style:italic;font-weight:800;text-transform:uppercase;color:#FFD21F}
+  h2{margin:0 0 20px;font-size:20px;color:#fff}
+  p{color:#C9D9EE;line-height:1.55}
+  a.btn{display:block;margin:18px 0 10px;padding:14px 18px;border-radius:12px;background:#FFD21F;color:#0A1A4D;font-weight:700;text-decoration:none;word-break:break-all}
+  .links a{color:#FFD21F;margin:0 8px;white-space:nowrap}
+  .langs{margin-top:26px;font-size:14px}
+  .langs a{color:#C9D9EE;margin:0 6px;cursor:pointer;text-decoration:underline}
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="LitMyst">
+  <h1>LitMyst</h1>
+  <h2 id="title"></h2>
+  <p id="intro"></p>
+  <a class="btn" id="mail" href="mailto:info.fc.developer@gmail.com?subject=LitMyst">info.fc.developer@gmail.com</a>
+  <p id="tip"></p>
+  <p class="links"><a id="priv" href="privacy.html"></a><a id="del" href="delete-account-it.html"></a></p>
+  <p class="langs"><a data-l="it">Italiano</a>·<a data-l="en">English</a>·<a data-l="es">Español</a>·<a data-l="fr">Français</a>·<a data-l="de">Deutsch</a></p>
+</main>
+<script>
+var T = {
+  it: { title: 'Assistenza', intro: 'Hai un problema, una domanda o un suggerimento su LitMyst? Scrivici: rispondiamo il prima possibile.', tip: 'Per aiutarci a risolvere in fretta, indica il modello del telefono, la versione dell’app e cosa stava succedendo.', priv: 'Informativa sulla privacy', del: 'Elimina il tuo account' },
+  en: { title: 'Support', intro: 'Do you have a problem, a question or a suggestion about LitMyst? Write to us and we will reply as soon as possible.', tip: 'To help us fix things quickly, please tell us your phone model, the app version and what was happening.', priv: 'Privacy policy', del: 'Delete your account' },
+  es: { title: 'Asistencia', intro: '¿Tienes un problema, una pregunta o una sugerencia sobre LitMyst? Escríbenos y te responderemos lo antes posible.', tip: 'Para ayudarnos a resolverlo rápido, indica el modelo de tu teléfono, la versión de la app y qué estaba pasando.', priv: 'Política de privacidad', del: 'Eliminar tu cuenta' },
+  fr: { title: 'Assistance', intro: 'Tu as un problème, une question ou une suggestion sur LitMyst ? Écris-nous, nous te répondrons dès que possible.', tip: 'Pour nous aider à résoudre vite, indique le modèle de ton téléphone, la version de l’app et ce qui se passait.', priv: 'Politique de confidentialité', del: 'Supprimer ton compte' },
+  de: { title: 'Support', intro: 'Hast du ein Problem, eine Frage oder einen Vorschlag zu LitMyst? Schreib uns, wir antworten so schnell wie möglich.', tip: 'Damit wir schnell helfen können, nenne uns bitte dein Handymodell, die App-Version und was passiert ist.', priv: 'Datenschutzerklärung', del: 'Konto löschen' }
+};
+function setLang(l) {
+  var t = T[l] || T.en;
+  var k = T[l] ? l : 'en';
+  document.documentElement.lang = k;
+  document.getElementById('title').textContent = t.title;
+  document.getElementById('intro').textContent = t.intro;
+  document.getElementById('tip').textContent = t.tip;
+  var p = document.getElementById('priv'); p.textContent = t.priv; p.href = 'privacy-' + k + '.html';
+  var d = document.getElementById('del'); d.textContent = t.del; d.href = 'delete-account-' + k + '.html';
+}
+var q = (location.search.match(/lang=(\w\w)/) || [])[1];
+setLang(q || (navigator.language || 'it').slice(0, 2));
+Array.prototype.forEach.call(document.querySelectorAll('.langs a'), function (a) {
+  a.addEventListener('click', function () { setLang(a.getAttribute('data-l')); });
+});
+</script>
+</body>
+</html>
